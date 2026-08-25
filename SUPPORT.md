@@ -24,7 +24,7 @@ For emergencies, call the local emergency number immediately.
 
 Please include:
 
-1. Device and iOS version
+1. Device and operating-system version
 2. App version
 3. Language selected in the app
 4. Specialty searched
@@ -50,3 +50,5 @@ If you notice unclear wording in German, English, Russian, Ukrainian, Polish, Tu
 Do not disclose security or privacy issues publicly if they include sensitive details. Contact OpenZen privately through the website:
 
 https://openzen.info
+
+Privacy policy: https://arentai86.github.io/medzen-support/privacy.html

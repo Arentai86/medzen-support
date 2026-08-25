@@ -1,95 +1,31 @@
 # MedZen – Arztsuche
 
-<p align="center">
-  <img src="assets/medzen-app-icon.jpg" alt="MedZen app icon" width="128" height="128">
-</p>
+MedZen helps people find medical practices in Germany by specialty, postcode, and search radius. Search runs offline against a local database. No login, advertising, analytics, or AI API is used.
 
-**Find relevant medical practices in Germany faster.**
-
-MedZen is an OpenZen iOS app that helps people search for doctor practices in Germany by specialty, postal code and optional location. It focuses on fast contact discovery: phone, email, website, address, route actions and spoken languages when available.
-
-[Download on the App Store](https://apps.apple.com/de/app/medzen-arztsuche/id6767482076)
+- [Privacy policy](PRIVACY.md)
+- [Support](SUPPORT.md)
+- [App Store](https://apps.apple.com/de/app/medzen-arztsuche/id6767482076)
 
 ## What MedZen does
 
-- Search for medical practices by specialty and postal code
-- Choose a flexible search radius
-- Optionally use location to detect the current postal code
-- Show contact details such as phone, email, website and address
-- Open direct actions for call, email, route and website
-- Display spoken languages of the practice when available
-- Support a multilingual interface: German, English, Russian, Ukrainian, Polish, Turkish and Arabic
+- Search public practice information by specialty and postcode
+- Optionally use foreground location to determine a postcode
+- Show contact details, directions, and known spoken languages
+- Support German, English, Russian, Ukrainian, Polish, Turkish, and Arabic
+- Display the data source and freshness
 
-## What MedZen is not
+Provider details can be incomplete or outdated and must be verified directly with the practice. Language information is shown only when the public source provides it.
 
-MedZen is not a medical device and does not provide medical advice.
+MedZen is not a medical device. It does not diagnose, treat, cure, or prevent any medical condition and does not provide emergency assistance. Consult a qualified healthcare professional for medical advice, diagnosis, or treatment. In an emergency in Germany, call 112.
 
-It does not diagnose, treat, recommend treatment, replace a doctor, or provide emergency help. Users should always verify availability, opening hours and contact details directly with the medical practice.
+## Data source
 
-In an emergency, call the local emergency number immediately.
+The bundled release snapshot currently contains OpenStreetMap data for North Rhine-Westphalia under the Open Database License. See [OpenStreetMap copyright and license information](https://www.openstreetmap.org/copyright).
 
-## App Store facts
+## Support and privacy
 
-- App Store name: **MedZen - Arztsuche**
-- Category: **Medical / Medizin**
-- Price: **Free / Gratis**
-- Minimum iOS version: **iOS 17.0**
-- Current version: **1.0**
-- Bundle ID: **com.medzen.app**
-- Developer: **Artem Stukalo**
-- App Store URL: https://apps.apple.com/de/app/medzen-arztsuche/id6767482076
+Do not post symptoms, diagnoses, insurance data, medical records, full addresses, phone numbers, appointment details, or screenshots containing personal data in public issues.
 
-## German App Store description
-
-> MedZen hilft Ihnen, Arztpraxen in Deutschland schneller und einfacher zu finden.
->
-> Wählen Sie eine Fachrichtung, geben Sie Ihre Postleitzahl ein oder verwenden Sie optional Ihren Standort – MedZen zeigt passende Praxen in Ihrer Nähe mit wichtigen Kontaktdaten auf einen Blick.
->
-> MedZen dient ausschließlich der Arztsuche und Kontaktorganisation. Die App bietet keine medizinische Beratung, keine Diagnose, keine Behandlung und keine Notfallhilfe.
-
-## Privacy-first support
-
-This repository is a public support and feedback space for MedZen.
-
-Please do not post private medical information, symptoms, diagnoses, insurance data, addresses, phone numbers, emails, appointment details, screenshots with personal data, or any emergency situation in GitHub issues.
-
-If you report a search problem, keep it general: specialty, approximate postal-code area, expected type of result and what went wrong.
-
-## Good issue examples
-
-- “Searching for Kinderarzt near 50667 returns too few results.”
-- “The Polish translation of this button is unclear.”
-- “The route action does not open Maps on my device.”
-- “This specialty name should be easier to understand in German.”
-
-## Improvement ideas
-
-Useful contributions and feedback include:
-
-- better specialty names and translations
-- accessibility improvements
-- UI clarity suggestions
-- search-result quality feedback
-- language support improvements
-- edge cases for postal codes and rural areas
-- safer wording around medical disclaimers
-
-## Part of OpenZen
-
-MedZen is part of **OpenZen** — practical AI products and privacy-first digital tools for real-world tasks.
-
-OpenZen products include:
-
-- **LifeZen** — AI-assisted waste-sorting guidance
-- **HelpZen** — help navigator for Germany
-- **MedZen** — doctor-search assistance for Germany
-- **OpenZen Studio** — AI-assisted CAD/product workflows
-- **OpenZen Remote** — safer mobile control layer for AI agents
-
-Website: https://openzen.info
-
-## Repository status
-
-This is a public support repository for the MedZen App Store product. It is not a full source-code mirror at this stage.
-
-The goal is to make support, feedback and improvement ideas visible so users and contributors can help make the product better.
+- Support: <https://arentai86.github.io/medzen-support/support.html>
+- Privacy: <https://arentai86.github.io/medzen-support/privacy.html>
+- OpenZen: <https://openzen.info>
